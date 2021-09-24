@@ -1,0 +1,1 @@
+PlayGroup is a Meetup clone based around locally hosted Magic: the Gathering events
